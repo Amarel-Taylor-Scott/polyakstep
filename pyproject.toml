@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "polyakstep"
+version = "0.1.0"
+description = "The (stochastic) Polyak step size for gradient descent (numpy): set the learning rate from the loss gap and gradient norm, alpha = (f - f_star) / (c ||g||^2) — no rate to tune. Matches the best hand-tuned fixed LR without knowing the curvature; honest about its one requirement (a credible f_star lower bound — overestimating it stalls the descent) and ships a safeguarded variant. Deterministic, honestly validated."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Amarel Taylor Scott" }]
+keywords = ["optimizer", "polyak-step", "sps", "gradient-descent", "step-size",
+            "learning-rate-free", "adaptive", "tuning-free", "numpy"]
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = ["numpy>=1.21"]
+
+[project.scripts]
+polyakstep = "polyakstep.cli:main"
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[tool.setuptools]
+packages = ["polyakstep"]
