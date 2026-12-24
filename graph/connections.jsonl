@@ -1,0 +1,12 @@
+{"from": "github:Amarel-Taylor-Scott/polyakstep/README.md#guarantees-each-mapped-to-a-test", "to": "github:Amarel-Taylor-Scott/polyakstep", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/polyakstep/README.md#limitations", "to": "github:Amarel-Taylor-Scott/polyakstep", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/polyakstep/README.md#the-idea", "to": "github:Amarel-Taylor-Scott/polyakstep", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/polyakstep/README.md#the-safeguard-shown-deterministically", "to": "github:Amarel-Taylor-Scott/polyakstep", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/polyakstep/README.md#what-the-honest-study-shows", "to": "github:Amarel-Taylor-Scott/polyakstep", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/polyakstep/polyakstep", "to": "github:Amarel-Taylor-Scott/polyakstep", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/polyakstep/polyakstep/__init__.py", "to": "github:Amarel-Taylor-Scott/polyakstep", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/polyakstep/polyakstep/__main__.py", "to": "github:Amarel-Taylor-Scott/polyakstep", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/polyakstep/polyakstep/cli.py", "to": "github:Amarel-Taylor-Scott/polyakstep", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/polyakstep/polyakstep/core.py", "to": "github:Amarel-Taylor-Scott/polyakstep", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/polyakstep/polyakstep/validate.py", "to": "github:Amarel-Taylor-Scott/polyakstep", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/polyakstep/tests", "to": "github:Amarel-Taylor-Scott/polyakstep", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}

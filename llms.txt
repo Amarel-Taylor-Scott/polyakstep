@@ -1,0 +1,28 @@
+# polyakstep
+
+> The (stochastic) Polyak step size for gradient descent (numpy): alpha=(f-f_star)/(c||g||^2), no learning rate to tune. Matches the best hand-tuned fixed rate without knowing the curvature; honest about needing a credible f_star (overestimating it stalls the descent) and ships a safeguarded variant.
+
+## Start here
+
+- [README](https://github.com/Amarel-Taylor-Scott/polyakstep/blob/main/README.md): what it is and how to use it
+
+## On the front page
+
+- [The idea](https://github.com/Amarel-Taylor-Scott/polyakstep/blob/main/README.md#the-idea): Pick the step that would land at f if the loss were linear:
+- [What the honest study shows](https://github.com/Amarel-Taylor-Scott/polyakstep/blob/main/README.md#what-the-honest-study-shows): Tuning-free, ill-conditioned realizable quadratic (cond 1000, optimum 0):
+- [The safeguard (shown deterministically)](https://github.com/Amarel-Taylor-Scott/polyakstep/blob/main/README.md#the-safeguard-shown-deterministically): safeguard=True (the default) keeps the step non-negative and clips it to [α_min, α_max]. The tests demonstrate the two failure modes it catches, exactly:
+- [Guarantees (each mapped to a test)](https://github.com/Amarel-Taylor-Scott/polyakstep/blob/main/README.md#guarantees-each-mapped-to-a-test): Step formula correct; c scales it; zero-grad handled (StepFormula); The safeguard bounds the exploding-step and negative-step failure modes, shown deterministically
+- [Limitations](https://github.com/Amarel-Taylor-Scott/polyakstep/blob/main/README.md#limitations): You must supply a credible f. This is the method's defining assumption, not an implementation detail, overestimating it stalls the descent (demonstrated above); Needs the loss
+
+## Parts
+
+- [polyakstep/__init__.py](https://github.com/Amarel-Taylor-Scott/polyakstep/blob/main/polyakstep/__init__.py): polyakstep, the (stochastic) Polyak step size for gradient descent (numpy). File polyakstep/__init__.py.
+- [cli.py](https://github.com/Amarel-Taylor-Scott/polyakstep/blob/main/polyakstep/cli.py): polyakstep command-line interface. File polyakstep/cli.py.
+- [core.py](https://github.com/Amarel-Taylor-Scott/polyakstep/blob/main/polyakstep/core.py): polyakstep, the (stochastic) Polyak step size for gradient descent (numpy). File polyakstep/core.py.
+- [validate.py](https://github.com/Amarel-Taylor-Scott/polyakstep/blob/main/polyakstep/validate.py): Honest scenarios for the Polyak step. File polyakstep/validate.py.
+- [__main__.py](https://github.com/Amarel-Taylor-Scott/polyakstep/blob/main/polyakstep/__main__.py): Enable python3 -m polyakstep. File polyakstep/__main__.py.
+
+## As data
+
+- [graph/items.jsonl](https://github.com/Amarel-Taylor-Scott/polyakstep/blob/main/graph/items.jsonl): everything above, one JSON object a line
+- [graph/connections.jsonl](https://github.com/Amarel-Taylor-Scott/polyakstep/blob/main/graph/connections.jsonl): what belongs to what
